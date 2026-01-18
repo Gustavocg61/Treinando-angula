@@ -1,0 +1,7 @@
+<p>user works!</p>
+
+@if (usuarios) {
+    @for (usuario of usuarios; track $index) {
+        <app-usercard [user]="usuario"></app-usercard>
+    }
+}
