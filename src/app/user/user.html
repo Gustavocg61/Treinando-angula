@@ -1,7 +1,7 @@
-<p>user works!</p>
+<h2>Usuários</h2>
 
-@if (usuarios) {
-    @for (usuario of usuarios; track $index) {
-        <app-usercard [user]="usuario"></app-usercard>
-    }
-}
+<div *ngFor="let user of usuarios">
+  <button (click)="verUsuario(user.id)">
+    {{ user.username }}
+  </button>
+</div>

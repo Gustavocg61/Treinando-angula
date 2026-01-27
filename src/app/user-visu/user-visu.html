@@ -1,0 +1,14 @@
+<p>Dados:</p>
+
+<div *ngIf="usuario" class="card">
+  <img
+    src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+    alt="Usuário"
+    class="avatar"
+  />
+
+  <div class="info">
+    <h3>{{ usuario.username }}</h3>
+    <p>{{ usuario.email }}</p>
+  </div>
+</div>
