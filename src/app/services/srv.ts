@@ -15,4 +15,8 @@ export class Srv {
   listarUsuarios(): Observable<UserModel[]> {
     return this.http.get<UserModel[]>(this.apiUrl);
   }
+
+  buscarUsuarioPorId(id: number): Observable<UserModel> {
+    return this.http.get<UserModel>(`${this.apiUrl}/${id}`);
+  }
 }
